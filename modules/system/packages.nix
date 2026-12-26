@@ -1,4 +1,4 @@
-{ config, pkgs, pkgsUnstable, traePkgs, ... }:
+{ pkgs, ... }:
 
 {
   environment.systemPackages = with pkgs; [
@@ -8,7 +8,5 @@
   ];
 
   programs.fish.enable = true;
-  programs.localsend.enable = true;
-  programs.localsend.package = pkgsUnstable.localsend;
   programs.firefox.enable = true;
 }

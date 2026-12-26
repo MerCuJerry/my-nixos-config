@@ -10,6 +10,7 @@
     ./boot.nix
     ./hardware-configuration.nix
     ./network.nix
+    ../../modules/system/firewall.nix
     ../../modules/system/timezone.nix
     ../../modules/system/locale.nix
     ../../modules/system/users.nix

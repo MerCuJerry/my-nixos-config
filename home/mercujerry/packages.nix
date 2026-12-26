@@ -18,6 +18,7 @@
     fzf # A command-line fuzzy finder
 
     # networking tools
+    pkgsUnstable.localsend
     mtr # A network diagnostic tool
     iperf3
     dnsutils  # `dig` + `nslookup`
