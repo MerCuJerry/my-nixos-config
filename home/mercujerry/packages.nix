@@ -1,4 +1,4 @@
-{ config, pkgs, pkgsUnstable, traePkgs, ... }:
+{ config, pkgs, pkgsUnstable, ... }:
 
 {
   home.packages = with pkgs; [
@@ -69,6 +69,7 @@
 
     # for development
     uv
+    pkgsUnstable.codex
 
     # fish plugins
     fishPlugins.tide
@@ -76,7 +77,6 @@
     # Chinese fxking useless software
     wechat
     pkgsUnstable.wpsoffice-cn
-    traePkgs.packages.${stdenv.hostPlatform.system}.trae-cn-fhs
   ];
 
   programs.vscode = {
