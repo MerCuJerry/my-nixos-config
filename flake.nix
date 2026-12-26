@@ -48,21 +48,12 @@
           inherit traePkgs;
         };
         modules = [
-          ./boot.nix
-          ./hardware-configuration.nix
-          ./configuration.nix
-          ./network.nix
-          ./system-environment.nix
-          ./locale.nix
-          ./users.nix
-          ./display.nix
-          ./proxy.nix
-          ./packages.nix
+          ./hosts/mekurilap
 
           home-manager.nixosModules.home-manager {
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
-            home-manager.users.mercujerry = import ./home;
+            home-manager.users.mercujerry = import ./home/mercujerry;
             home-manager.extraSpecialArgs = {
               inherit pkgsUnstable;
               inherit traePkgs;

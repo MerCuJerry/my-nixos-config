@@ -6,6 +6,18 @@
 
 {
 
+  imports = [
+    ./boot.nix
+    ./hardware-configuration.nix
+    ./network.nix
+    ../../modules/system/timezone.nix
+    ../../modules/system/locale.nix
+    ../../modules/system/users.nix
+    ../../modules/desktop/plasma.nix
+    ../../modules/services/v2raya.nix
+    ../../modules/system/packages.nix
+  ];
+
   nixpkgs.config.allowUnfree = true;
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   programs.nix-ld.enable = true;
